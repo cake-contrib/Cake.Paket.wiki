@@ -72,7 +72,7 @@ Task("Paket-Push").IsDependentOn("Paket-Pack").Does(() =>
 
 ### Cake.Paket Configuration
 
-By default cake looks in the *.\\.paket* directory for *paket.bootstrapper.exe*. If you need to re-define the path you have three options
+By default cake looks in the `.\.paket` directory for *paket.bootstrapper.exe*. If you need to re-define the path you have three options
 
 1. Set the ToolPath in the cake script e.g. `new PaketPackSettings{ToolPath=".\.paket"}`
 2. Add the flag *--paket* to *Cake.exe* e.g. `Cake.exe --paket=.\.paket`
