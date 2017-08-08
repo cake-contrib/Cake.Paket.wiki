@@ -6,7 +6,7 @@ In order to use paket commands such as `paket.exe restore ...`, `paket.exe pack 
 
 ## Basic Usage
 
-Assuming you've read the section on [Cake.Paket.Module](Cake.Paket.Module.md), if you want to use paket commands, you'll need to include the addin *Cake.Paket* in the *paket.dependencies* file
+Assuming you've read the section on [Cake.Paket.Module](Cake.Paket.Module), if you want to use paket commands, you'll need to include the addin *Cake.Paket* in the *paket.dependencies* file
 
 ```bash
 # tools
