@@ -70,7 +70,7 @@ Task("Paket-Push").IsDependentOn("Paket-Pack").Does(() =>
 ...
 ```
 
-## Cake.Paket Configuration
+### Cake.Paket Configuration
 
 By default cake looks in the *.\\.paket* directory for *paket.bootstrapper.exe*. If you need to re-define the path you have three options
 
@@ -78,6 +78,6 @@ By default cake looks in the *.\\.paket* directory for *paket.bootstrapper.exe*.
 2. Add the flag *--paket* to *Cake.exe* e.g. `Cake.exe --paket=.\.paket`
 3. Set the PAKET enviornment variable before calling *Cake.exe* e.g. `ENV:PAKET=.\.paket` or `export PAKET=./.paket`
 
-## API
+### API
 
 API documentation for *Cake.Paket* can be found on [Cake's](http://cakebuild.net/) website. Alternativly, see our [API](https://larzw.github.io/Cake.Paket/site/api/Cake.Paket.Addin.PaketAliases.html) documentation.
