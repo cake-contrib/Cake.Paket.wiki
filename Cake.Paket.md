@@ -80,4 +80,4 @@ By default cake looks in the `.\.paket` directory for *paket.bootstrapper.exe*. 
 
 ### API
 
-API documentation for *Cake.Paket* can be found on [Cake's](http://cakebuild.net/) website. Alternativly, see our [API](https://larzw.github.io/Cake.Paket/site/api/Cake.Paket.Addin.PaketAliases.html) documentation.
+API documentation for *Cake.Paket* can be found on [Cake's](http://cakebuild.net/dsl/paket/) website.
