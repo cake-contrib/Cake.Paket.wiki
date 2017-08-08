@@ -75,7 +75,7 @@ Our cake script can now use paket
 
 As you can see, we replaced *nuget* with *paket* and specified the group in the URI. Think of this as a replacement for the [paket.references](https://fsprojects.github.io/Paket/references-files.html) file. Furthermore, you can't specify a version in the URI; this is handeled by the *paket.dependencies* file. Also, we specified the module directory location uisng the flag *paths_modules*. See [default configuration values](http://cakebuild.net/docs/fundamentals/default-configuration-values) for more information.
 
-## Removing Groups from the URI
+### Removing Groups from the URI
 
 If you create dependency groups that correspond to cakes tool/addin directory path, you can avoid using groups in the URI
 
@@ -119,7 +119,7 @@ As you can see, we removed the group from the URI. This is because we grouped th
 
 A quick tip is to configure the tools path as `--paths_tools=.\packages`, then you don't need groups in the tool URI ever. This is because cakes tool locator handles it for you. However, for projects with many dependencies, you may see a performance increase by specifing the group in the tool URI and/or restricting the tool path.
 
-## Complex Dependency Groups
+### Complex Dependency Groups
 
 You can group the *paket.dependencies* file however you want! For example,
 
