@@ -1,6 +1,6 @@
 In order to use paket instead of nuget in the preprocessor directive e.g. `#tool paket:?package=Cake.Foo` and/or  `#addin paket:?package=Cake.Bar`, you need to include *Cake.Paket.Module* and ensure cake can find the module.
 
-# Basic Usage
+## Basic Usage
 
 Although the following directory structure is not required, we'll use it for our example
 
