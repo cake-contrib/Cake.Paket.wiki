@@ -1,6 +1,6 @@
 This section is for maintainers of the project.
 
-## Creating a Release
+### Creating a Release
 
 * Create the **body** of the release notes (say *releasenotes.md*). Note, don't add this to the repository.
 * `git checkout -b release-1.0.0`
@@ -16,7 +16,7 @@ This section is for maintainers of the project.
 * `.\build.ps1 -Target Paket-Push -ScriptArgs "-nuGetUrl='https://www.nuget.org/api/v2/package' -nuGetApiKey='00000000-0000-0000-0000-000000000000'"`
 * Update Cake.Paket.Example with the new version.
 
-## Documentation
+### Documentation
 
 You may need to empty your cache and hard reload to see your content changes!
 
