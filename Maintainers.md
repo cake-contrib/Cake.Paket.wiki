@@ -15,16 +15,3 @@ This section is for maintainers of the project.
 * `.\build.ps1 -Target Release-On-Github -ScriptArgs "-releaseNotes='C:\Users\larz\Desktop\releasenotes.md' -gitHubUserName='username' -gitHubPassword='password'"`
 * `.\build.ps1 -Target Paket-Push -ScriptArgs "-nuGetUrl='https://www.nuget.org/api/v2/package' -nuGetApiKey='00000000-0000-0000-0000-000000000000'"`
 * Update Cake.Paket.Example with the new version.
-
-### Documentation
-
-You may need to empty your cache and hard reload to see your content changes!
-
-* The content for the site can be found in
-    * docs/images
-    * docs/manual
-* To build the site run
-    * `.\build.ps1 -Target Generate-Docs`
-* Only changes pushed to the master branch will appear on the online documentation. Thus, for local developoment use
-    * `.\packages\tools\docfx.console\tools\docfx.exe .\docs\docfx.json --serve`
-    * Then navigate to `http://localhost:8080/`
