@@ -168,6 +168,6 @@ where the bootstrapper script from the the last section was used.
 
 A quick reminder is that in paket, if you don't place a dependency in a group, it's place in the main group.
 
-## Don't use the Legacy Preprocessor Notation
+### Don't use the Legacy Preprocessor Notation
 
 You'll see the legacy notation for tools and addins e.g. `#addin Cake.Figlet`. Since this is equivelent to `#addin nuget:?package=Cake.Figlet` you should not use it.
