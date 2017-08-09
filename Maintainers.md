@@ -7,4 +7,3 @@ This section is for maintainers of the project.
 * Run `.\build.ps1 -Target Pre-Release`.
 * Run `git tag -a "1.0.0" -m "1.0.0"`.
 * Run `git push origin "1.0.0"`.
-* Go to github and publish the release notes.
