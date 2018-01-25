@@ -6,5 +6,5 @@ The Cake team states
 
 With this in mind, we created a cake bootstrapper script similar to the one provided by the cake team, but it uses paket instead of nuget.
 
-- On Windows use PowerShell and run [build.ps1](https://github.com/larzw/Cake.Paket/blob/master/build.ps1). if it errors out due to an execution policy, take a look at [changing the execution policy](https://technet.microsoft.com/en-us/library/ee176961.aspx).
-- On Linux or OS X use the terminal and run [build.sh](https://github.com/larzw/Cake.Paket/blob/master/build.sh). You may need to change the permissions `chmod +x build.sh`.
+- On Windows use PowerShell and run [build.ps1](https://github.com/cake-contrib/Cake.Paket/blob/master/build.ps1). if it errors out due to an execution policy, take a look at [changing the execution policy](https://technet.microsoft.com/en-us/library/ee176961.aspx).
+- On Linux or OS X use the terminal and run [build.sh](https://github.com/cake-contrib/Cake.Paket/blob/master/build.sh). You may need to change the permissions `chmod +x build.sh`.
