@@ -1,1 +1,1 @@
-Cake.Paket adds Paket support to Cake via a Cake addin and module. The [readme](https://github.com/larzw/Cake.Paket#cakepaket) file has more introdutory information.
+Cake.Paket adds Paket support to Cake via a Cake addin and module. The [readme](https://github.com/cake-contrib/Cake.Paket#cakepaket) file has more introdutory information.
